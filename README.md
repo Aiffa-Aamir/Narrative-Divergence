@@ -8,11 +8,16 @@ A tool that pulls the same news event from multiple outlets and uses an LLM to a
 
 # Demo
 
-1. Brutalist landing page <img width="904" height="334" alt="1" src="https://github.com/user-attachments/assets/5b812d90-d5e0-47b0-9a95-7030ef33e1c5" />
-2. Search a topic <img width="739" height="302" alt="2" src="https://github.com/user-attachments/assets/d6b3f453-35a5-4601-8974-8fd47e8b7b94" />
-3. Per-outlet sentiment + framing cards <img width="674" height="396" alt="3" src="https://github.com/user-attachments/assets/8bc5baed-5e78-44ed-beea-e64c29674c0b" />
-4. Unified neutral summary + comparison <img width="676" height="419" alt="4" src="https://github.com/user-attachments/assets/de9542db-5292-4725-807b-d507aba3bc05" />
-5. Real source article (BBC) matched by the tool <img width="934" height="422" alt="5" src="https://github.com/user-attachments/assets/c471d32a-ffbc-4494-b290-00be99c1695f" />
+1. Brutalist landing page:
+   <img width="904" height="334" alt="1" src="https://github.com/user-attachments/assets/5b812d90-d5e0-47b0-9a95-7030ef33e1c5" />
+2. Search a topic:
+   <img width="739" height="302" alt="2" src="https://github.com/user-attachments/assets/d6b3f453-35a5-4601-8974-8fd47e8b7b94" />
+3. Per-outlet sentiment + framing cards:
+   <img width="674" height="396" alt="3" src="https://github.com/user-attachments/assets/8bc5baed-5e78-44ed-beea-e64c29674c0b" />
+4. Unified neutral summary + comparison:
+   <img width="676" height="419" alt="4" src="https://github.com/user-attachments/assets/de9542db-5292-4725-807b-d507aba3bc05" />
+5. Real source article (BBC) matched by the tool"
+  <img width="934" height="422" alt="5" src="https://github.com/user-attachments/assets/c471d32a-ffbc-4494-b290-00be99c1695f" />
 
 What it does
 
