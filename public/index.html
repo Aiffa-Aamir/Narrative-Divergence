@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NARRATIVE DIVERGENCE</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="wrap">
+    <header class="header">
+      <h1 class="title">NARRATIVE<br/>DIVERGENCE</h1>
+      <p class="subtitle">SAME STORY. DIFFERENT SPIN. SEE IT.</p>
+    </header>
+
+    <div class="search-row">
+      <input id="topicInput" type="text" placeholder="TYPE A TOPIC..." class="input" />
+      <button id="analyzeBtn" class="btn">
+        ANALYZE <span class="btn-icon">⚡</span>
+      </button>
+    </div>
+
+    <div id="loading" class="loading hidden">
+      <span class="spinner">◆</span> DIGGING THROUGH HEADLINES...
+    </div>
+    <div id="error" class="error hidden"></div>
+
+    <div id="summaryBox" class="summary-box hidden">
+      <h2 class="summary-label">📰 UNIFIED SUMMARY</h2>
+      <p id="summaryText" class="summary-text"></p>
+    </div>
+
+    <div id="results" class="results"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
